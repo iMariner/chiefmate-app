@@ -47,7 +47,7 @@ window.CONTENT = {
     "num": 1,
     "func": "nav",
     "title": "Plan a voyage and conduct navigation",
-    "one": "Build a berth-to-berth plan that is safe, legal and workable — then monitor it and change it when the facts change.",
+    "one": "Build a berth-to-berth plan that is safe, legal and workable — then monitor it and change it when the facts change. [UPDATE TEST 1]",
     "know": [
      "<b>Five gates:</b> appraise, plan, brief, execute, monitor. The plan is never finished at departure.",
      "<b>Information pack:</b> ENCs and paper charts, Sailing Directions, Notices to Mariners, ALRS, tide tables, pilot book, routing charts, load-line zones.",
